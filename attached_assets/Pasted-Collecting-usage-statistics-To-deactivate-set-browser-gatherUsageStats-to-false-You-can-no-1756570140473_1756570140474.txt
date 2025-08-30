@@ -1,0 +1,44 @@
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://0.0.0.0:5000
+
+2025-08-30 16:08:13.482782: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2025-08-30 16:08:13.569982: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-08-30 16:08:16.378168: I external/local_xla/xla/tsl/cuda/cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+INFO:data.preprocessing:Loading stock market data...
+INFO:data.data_loader:Loading data for US (^GSPC)
+INFO:data.data_loader:Loaded 4531 records for US
+INFO:data.data_loader:Loading data for UK (^FTSE)
+INFO:data.data_loader:Loaded 4545 records for UK
+INFO:data.data_loader:Loading data for China (000001.SS)
+INFO:data.data_loader:Loaded 4370 records for China
+INFO:data.data_loader:Loading data for India (^NSEI)
+INFO:data.data_loader:Loaded 3747 records for India
+WARNING:data.data_loader:Data quality issues for India: High percentage of zero volume days: 35.39%
+INFO:data.data_loader:Data validation passed for US
+INFO:data.data_loader:Data validation passed for UK
+INFO:data.data_loader:Data validation passed for China
+WARNING:data.data_loader:Data validation failed for India: ['High percentage of zero volume days: 35.39%']
+INFO:data.preprocessing:Data loading completed successfully
+INFO:data.preprocessing:Calculating technical indicators...
+INFO:data.technical_indicators:Calculating technical indicators for US
+ERROR:data.technical_indicators:Error calculating technical indicators: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+ERROR:data.technical_indicators:Failed to calculate indicators for US: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+INFO:data.technical_indicators:Calculating technical indicators for UK
+ERROR:data.technical_indicators:Error calculating technical indicators: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+ERROR:data.technical_indicators:Failed to calculate indicators for UK: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+INFO:data.technical_indicators:Calculating technical indicators for China
+ERROR:data.technical_indicators:Error calculating technical indicators: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+ERROR:data.technical_indicators:Failed to calculate indicators for China: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+INFO:data.technical_indicators:Calculating technical indicators for India
+ERROR:data.technical_indicators:Error calculating technical indicators: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+ERROR:data.technical_indicators:Failed to calculate indicators for India: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+INFO:data.preprocessing:Technical indicators calculation completed
+INFO:data.preprocessing:Applying EEMD filtering...
+INFO:utils.eemd_decomposition:Applying EEMD filtering to US
+INFO:utils.eemd_decomposition:Starting EEMD decomposition with 100 trials
+^C  Stopping...
